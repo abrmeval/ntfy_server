@@ -1,4 +1,4 @@
-base-url: "https://ntfy-amv.onrender.com"
+base-url: "https://ntfy-render-latest.onrender.com"
 cache-file: "/var/cache/ntfy/cache.db"
 auth-file: "/var/lib/ntfy/auth.db"
 auth-default-access: "deny-all"

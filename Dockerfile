@@ -1,7 +1,7 @@
 FROM binwiederhier/ntfy:latest
 
 COPY server.yml /etc/ntfy/server.yml
-COPY entrypoint.sh /entrypoint.sh
-RUN chmod +x /entrypoint.sh
+COPY entrypoint-auto-provision.sh /entrypoint-auto-provision.sh
+RUN chmod +x /entrypoint-auto-provision.sh
 
-ENTRYPOINT ["/entrypoint.sh"]
+ENTRYPOINT ["/entrypoint-auto-provision.sh"]
